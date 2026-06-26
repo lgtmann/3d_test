@@ -1,0 +1,13 @@
+# Godot 4 — editor-generated import cache and per-user files
+.godot/
+.import/
+export.cfg
+export_presets.cfg
+
+# Mono/.NET (unused here, but safe)
+.mono/
+data_*/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
